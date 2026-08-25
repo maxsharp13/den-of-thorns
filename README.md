@@ -1,36 +1,168 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Den of Thorns
 
-## Getting Started
+Den of Thorns is a modern clothing brand website focused on strong visual identity, responsive design, and a polished e-commerce-style user experience.
 
-First, run the development server:
+The project was built to translate the brand’s aesthetic into a clean, modern storefront that feels intentional across desktop and mobile devices.
+
+## Live Site
+
+**https://den-of-thorns.vercel.app/**
+
+## About the Project
+
+Den of Thorns was designed as a visually driven storefront for a clothing brand.
+
+The goal was to create a site that feels distinct and memorable while still keeping navigation, product presentation, and the overall shopping experience simple and intuitive.
+
+The project gave me an opportunity to focus heavily on:
+
+* Brand-focused UI design
+* Product presentation
+* Responsive layouts
+* Mobile-first development
+* Reusable components
+* Visual hierarchy
+* E-commerce-style navigation and UX
+
+## Tech Stack
+
+This project is built with:
+
+* Next.js
+* React
+* TypeScript
+* Tailwind CSS
+* HTML
+* Responsive Web Design
+* UI/UX principles
+
+## Features
+
+* Responsive storefront layout
+* Mobile-friendly navigation
+* Product-focused design
+* Strong visual branding
+* Reusable React components
+* Responsive product sections
+* Clean typography and spacing
+* Modern hover and interaction states
+* Optimized layouts for desktop, tablet, and mobile
+
+## Design Approach
+
+The design of Den of Thorns was built around the identity of the brand rather than using a generic e-commerce template.
+
+I focused on creating a storefront where the visuals and products carry most of the experience while keeping the interface simple enough that users can quickly understand where to go and what to interact with.
+
+The main priorities were:
+
+1. Establish a strong visual identity
+2. Keep product presentation clean and prominent
+3. Maintain simple navigation
+4. Build reusable responsive components
+5. Ensure the design translates well to mobile
+6. Preserve consistency across the entire storefront
+
+## Development Approach
+
+The site was built using reusable React components and Next.js, with Tailwind CSS handling the responsive design system and styling.
+
+I focused on keeping the component structure organized and making it easy to update or expand the storefront as the brand grows.
+
+## Current Scope
+
+The current version focuses primarily on the frontend storefront and user experience.
+
+The project is intended to demonstrate:
+
+* E-commerce UI design
+* Responsive frontend development
+* Brand implementation
+* Component-based architecture
+* Modern web design principles
+
+A full production e-commerce system could later expand the site with features such as product management, inventory, checkout, authentication, and payment processing.
+
+## Running Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/maxsharp13/den-of-thorns.git
+```
+
+Navigate into the project:
+
+```bash
+cd den-of-thorns
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Available Scripts
 
-## Learn More
+Run the development server:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run dev
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Create a production build:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run build
+```
 
-## Deploy on Vercel
+Start the production build:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+npm start
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Run ESLint:
+
+```bash
+npm run lint
+```
+
+## Deployment
+
+Den of Thorns is deployed using **Vercel**.
+
+**Live Site:** https://den-of-thorns.vercel.app/
+
+## Repository
+
+**GitHub:** https://github.com/maxsharp13/den-of-thorns
+
+## Developer
+
+**Max Sharpnack**
+
+Software Engineer · Web Developer
+Founder, Sharp Sites Web
+
+**Portfolio:** https://max-portfolio-xi.vercel.app/
+**Sharp Sites Web:** https://www.sharpsitesweb.com/
+**GitHub:** https://github.com/maxsharp13
+**LinkedIn:** https://www.linkedin.com/in/max-sharpnack-1a5a212a6
+
+---
+
+Built to explore the intersection of brand identity, frontend development, and modern e-commerce design.
